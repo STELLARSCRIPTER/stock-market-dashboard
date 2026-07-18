@@ -1,0 +1,23 @@
+# Secrets — never commit these
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Cached API data (large, personal, regenerable)
+*.pkl
+
+# Logs
+run_log.txt
+
+# Generated chart images (optional — remove this line if you want to keep them)
+*_chart.png
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk files
+.DS_Store
+Thumbs.db
