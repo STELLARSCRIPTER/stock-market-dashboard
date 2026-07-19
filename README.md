@@ -4,7 +4,7 @@ An end-to-end data pipeline and interactive dashboard tracking AAPL, GOOGL, and 
 
 ## Preview
 
-A full dashboard preview (PDF export) is included in this repo — see `alpha_vantage_dashboard.pdf`.
+A full dashboard preview (PDF export) is included in this repo see `alpha_vantage_dashboard.pdf`.
 
 ## Pipeline Overview
 
